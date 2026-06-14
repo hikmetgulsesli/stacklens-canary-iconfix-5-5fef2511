@@ -1,0 +1,29 @@
+[
+  {
+    "screenId": "c9ac427bc7df4c388f7c47b160a05138",
+    "name": "Record Editor - Product",
+    "type": "form",
+    "description": "Record Editor - Product screen",
+    "surfaceIds": [
+      "SURF_RECORD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "9d4613a282f0414da26490b42d6f29be",
+    "name": "Insights - Product",
+    "type": "app-screen",
+    "description": "Insights - Product screen",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "f6c65a4f0cac42f38f35ab42114560ec",
+    "name": "Record Operations - Product",
+    "type": "app-screen",
+    "description": "Record Operations - Product screen",
+    "surfaceIds": [
+      "SURF_RECORD_OPERATIONS"
+    ]
+  }
+]
